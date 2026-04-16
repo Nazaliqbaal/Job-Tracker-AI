@@ -1,0 +1,11 @@
+
+@import "tailwindcss";
+
+@theme {
+  --font-ubuntu: "Ubuntu", ui-sans-serif, system-ui;
+  --font-poppins:"Poppins", sans-serif;
+  --color-primary:#5046e4;
+  --color-secondary:#f59d0b;
+  --color-tertiary:#23c65f;
+  --color-background:#f8fafb
+}
