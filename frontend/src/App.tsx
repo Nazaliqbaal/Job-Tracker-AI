@@ -102,8 +102,6 @@ function App() {
       ? selectedStory.items[openEditCardDetails.index]
       : null;
 
-  console.log(selectedCard, "selectedCard is");
-
   const handleStatusClick = (type: statusType) => {
     console.log(type);
     setSelectedStatus(type);
